@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FAQ — velio free local media asset management (MAM) for Windows</title>
+<meta name="description" content="Answers about velio: is it free, does it modify or upload my files, does it work offline, NAS and external drives, natural-language search, library size, platforms, and MAM vs DAM.">
+<link rel="canonical" href="https://laypauls.github.io/faq/">
+<link rel="icon" href="/favicon.png">
+<link rel="stylesheet" href="/assets/site.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    { "@type": "Question", "name": "Is velio free?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. velio is open-source software under the GPL-3.0-only license with no paid tier. If you choose to use an external AI service (OpenAI, Gemini or Claude), that provider bills you for your own API key or subscription." } },
+    { "@type": "Question", "name": "Does velio modify, move or copy my files?", "acceptedAnswer": { "@type": "Answer", "text": "No. velio indexes files where they are and never copies them into its own library. It writes thumbnails, indexes and backups only to its own data folder. Originals are deleted or moved only when you explicitly ask and confirm with your password." } },
+    { "@type": "Question", "name": "Does velio work offline?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Browsing, full-text search, semantic search, local speech-to-text and organizing work without an internet connection. The network is used only for optional external AI analysis, the first download of local AI models and update checks." } },
+    { "@type": "Question", "name": "Does velio upload my media to the cloud?", "acceptedAnswer": { "@type": "Answer", "text": "Not unless you turn on external AI analysis and give consent. Even then only downscaled images, representative video frames and metadata or text are sent. Original files and original audio are never uploaded." } },
+    { "@type": "Question", "name": "What happens when an external drive or NAS is disconnected?", "acceptedAnswer": { "@type": "Answer", "text": "Its assets are marked offline rather than deleted. Thumbnails, tags, search data and AI results are kept, and the assets come back when the drive is reconnected." } },
+    { "@type": "Question", "name": "Can I search my photos and videos with natural language?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Local embedding models (CLIP and multilingual-e5) let you search images and video frames by a description and find visually similar media, without sending anything to the cloud." } },
+    { "@type": "Question", "name": "How large a library can velio handle?", "acceptedAnswer": { "@type": "Answer", "text": "velio is designed for libraries of up to 1 million media files, with a target of showing the first page of search results within 3 seconds." } },
+    { "@type": "Question", "name": "Does velio run on macOS or Linux?", "acceptedAnswer": { "@type": "Answer", "text": "Not at the moment. velio supports Windows 10 and 11 (x64) only." } },
+    { "@type": "Question", "name": "What is the difference between MAM and DAM?", "acceptedAnswer": { "@type": "Answer", "text": "Both manage digital media. Media asset management (MAM) usually refers to time-based media such as video and audio, while digital asset management (DAM) usually focuses on images and documents. velio manages images, video and audio, but not documents." } }
+  ]
+}
+</script>
+</head>
+<body>
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="/"><img src="/assets/icon.png" alt="" width="28" height="28">velio.</a>
+    <nav class="main" aria-label="Main">
+      <a href="/features/">Features</a>
+      <a href="/install/">Install</a>
+      <a href="/compare/">Compare</a>
+      <a href="/faq/" aria-current="page">FAQ</a>
+      <a href="https://github.com/laypauls/velio-mam-desktop">GitHub</a>
+      <a href="/ko/" hreflang="ko" lang="ko">한국어</a>
+    </nav>
+  </div>
+</header>
+
+<main class="doc wrap">
+  <h1>Frequently asked questions</h1>
+  <dl class="faq">
+    <dt>Is velio free?</dt>
+    <dd>Yes. velio is open-source software under the GPL-3.0-only license with no paid tier. If you choose to use an external AI service (OpenAI, Gemini or Claude), that provider bills you for your own API key or subscription.</dd>
+
+    <dt>Does velio modify, move or copy my files?</dt>
+    <dd>No. velio indexes files where they are and never copies them into its own library. It writes thumbnails, indexes and backups only to its own data folder. Originals are deleted or moved only when you explicitly ask and confirm with your password.</dd>
+
+    <dt>Does velio work offline?</dt>
+    <dd>Yes. Browsing, full-text search, semantic search, local speech-to-text and organizing work without an internet connection. The network is used only for optional external AI analysis, the first download of local AI models and update checks.</dd>
+
+    <dt>Does velio upload my media to the cloud?</dt>
+    <dd>Not unless you turn on external AI analysis and give consent. Even then only downscaled images, representative video frames and metadata or text are sent. Original files and original audio are never uploaded; speech-to-text runs locally.</dd>
+
+    <dt>What happens when an external drive or NAS is disconnected?</dt>
+    <dd>Its assets are marked offline rather than deleted. Thumbnails, tags, search data and AI results are kept, and the assets come back when the drive is reconnected.</dd>
+
+    <dt>Can I search my photos and videos with natural language?</dt>
+    <dd>Yes. Local embedding models (CLIP and multilingual-e5) let you search images and video frames by a description such as "a red car on a beach at sunset" and find visually similar media, without sending anything to the cloud.</dd>
+
+    <dt>How large a library can velio handle?</dt>
+    <dd>velio is designed for libraries of up to 1 million media files, with a target of showing the first page of search results within 3 seconds.</dd>
+
+    <dt>Does velio run on macOS or Linux?</dt>
+    <dd>Not at the moment. velio supports Windows 10 and 11 (x64) only.</dd>
+
+    <dt>Why does Windows show a SmartScreen warning?</dt>
+    <dd>The installer is not code-signed yet. Choose <strong>More info → Run anyway</strong>. The source code and release builds are public on <a href="https://github.com/laypauls/velio-mam-desktop">GitHub</a>.</dd>
+
+    <dt>What is the difference between MAM and DAM?</dt>
+    <dd>Both manage digital media. Media asset management (MAM) usually refers to time-based media such as video and audio, while digital asset management (DAM) usually focuses on images and documents. velio manages images, video and audio, but not documents.</dd>
+  </dl>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <span>velio — local media asset manager · GPL-3.0-only</span>
+    <a href="https://github.com/laypauls/velio-mam-desktop/blob/main/LICENSE">License</a>
+    <a href="https://github.com/laypauls/velio-mam-desktop/blob/main/THIRD_PARTY_NOTICES.md">Third-party notices</a>
+    <a href="https://github.com/laypauls/velio-mam-desktop/releases">Releases</a>
+    <a href="/ko/" hreflang="ko" lang="ko">한국어</a>
+  </div>
+</footer>
+</body>
+</html>

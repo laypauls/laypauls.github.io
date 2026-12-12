@@ -1,0 +1,25 @@
+# velio
+
+> velio (also written "velio.") is a free, open-source (GPL-3.0-only) media asset management (MAM) desktop app for Windows 10/11. It indexes the images, videos and audio a single user owns on local drives, USB drives and NAS shares in place, and provides offline full-text search, local AI semantic search (CLIP, multilingual-e5), local speech-to-text (whisper.cpp), tags, collections and a built-in player. It never modifies, moves or uploads original files without explicit user action.
+
+Key facts:
+- Platform: Windows 10/11 x64 only (no macOS or Linux)
+- Price: free, no paid tier; optional external AI (OpenAI, Gemini, Claude) uses the user's own key or subscription
+- Files stay in their folders; nothing is copied into an app library
+- Works offline; external AI is off until the user consents, and only downscaled images, representative frames and text are sent
+- Designed for libraries of up to 1 million media files
+- Status: early development (0.x); installer not code-signed
+
+## Docs
+
+- [Features](https://laypauls.github.io/features/): full feature list and supported formats
+- [Install](https://laypauls.github.io/install/): download, requirements, SmartScreen, data location
+- [Compare](https://laypauls.github.io/compare/): comparison with Eagle, digiKam, Adobe Bridge, XnView MP, Hydrus Network, TagSpaces
+- [FAQ](https://laypauls.github.io/faq/): common questions
+- [한국어](https://laypauls.github.io/ko/): Korean overview
+
+## Project
+
+- [GitHub repository](https://github.com/laypauls/velio-mam-desktop)
+- [Latest release](https://github.com/laypauls/velio-mam-desktop/releases/latest)
+- [License](https://github.com/laypauls/velio-mam-desktop/blob/main/LICENSE)

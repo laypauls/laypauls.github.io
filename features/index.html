@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Features — velio local media asset management for Windows</title>
+<meta name="description" content="velio features: index images, videos and audio on PC, USB and NAS in place; full-text and natural-language semantic search; local speech-to-text; tags, collections, ratings; built-in player; optional external AI analysis.">
+<link rel="canonical" href="https://laypauls.github.io/features/">
+<link rel="icon" href="/favicon.png">
+<link rel="stylesheet" href="/assets/site.css">
+<meta property="og:title" content="velio features">
+<meta property="og:image" content="https://laypauls.github.io/assets/preview.png">
+</head>
+<body>
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="/"><img src="/assets/icon.png" alt="" width="28" height="28">velio.</a>
+    <nav class="main" aria-label="Main">
+      <a href="/features/" aria-current="page">Features</a>
+      <a href="/install/">Install</a>
+      <a href="/compare/">Compare</a>
+      <a href="/faq/">FAQ</a>
+      <a href="https://github.com/laypauls/velio-mam-desktop">GitHub</a>
+      <a href="/ko/" hreflang="ko" lang="ko">한국어</a>
+    </nav>
+  </div>
+</header>
+
+<main class="doc wrap">
+  <h1>Features</h1>
+  <p>velio is a free, open-source media asset management (MAM) desktop app for Windows 10/11. Everything below runs on your own PC.</p>
+
+  <h2>Media ingestion and management</h2>
+  <ul>
+    <li>Register multiple managed folders (including subfolders) on local drives, external USB drives and NAS shares</li>
+    <li>Real-time change detection plus periodic rescans; interrupted scans resume where they left off</li>
+    <li>Immutable asset IDs: a file that only changed path is relinked to its existing asset; a file whose content changed becomes a new asset</li>
+    <li>Exact duplicates detected by full-content hash</li>
+    <li>Disconnected drives or NAS shares are not treated as deletions — assets are marked <code>offline</code> or <code>missing</code> and keep their thumbnails, search data and AI results</li>
+    <li>Metadata extraction (capture date, resolution, duration, etc.), thumbnails and video previews</li>
+  </ul>
+
+  <h2>Browsing and search</h2>
+  <ul>
+    <li>Folder browser, virtualized gallery, list view, grouping and sorting by date</li>
+    <li>Full-text search over file names, tags, notes, metadata, AI descriptions and speech transcripts, with Korean morphological analysis</li>
+    <li>Filters for type, date, duration, size and more</li>
+    <li>Natural-language semantic search and similar image/video search with local embedding models (CLIP, multilingual-e5)</li>
+    <li>Custom metadata fields (text, number, date, yes/no, single and multiple choice) usable as filters — never written to the original files</li>
+  </ul>
+
+  <h2>Organizing and reuse</h2>
+  <ul>
+    <li>Tags, notes, favorites, star ratings and virtual collections (an asset can belong to several collections without moving files)</li>
+    <li>Bulk copy and export, copy files to the clipboard</li>
+    <li>Open the original, or reveal it in Windows Explorer</li>
+  </ul>
+
+  <h2>Preview and playback</h2>
+  <ul>
+    <li>Image viewer and built-in video/audio player (libmpv) that handles professional codecs</li>
+    <li>External subtitles, scene-cut detection and editing, play ranges and resume playback</li>
+  </ul>
+
+  <h2>AI analysis</h2>
+  <ul>
+    <li><strong>Local AI</strong>: CLIP and multilingual-e5 embeddings (ONNX Runtime) and whisper.cpp speech-to-text</li>
+    <li><strong>External AI (optional)</strong>: official OpenAI, Gemini and Claude APIs for image descriptions, video scene descriptions, OCR and keywords; results are editable and searchable</li>
+    <li>Nothing is sent externally until you consent. Only downscaled images, representative frames and metadata/text are sent; original audio is never sent</li>
+    <li>Automatic retries, manual retry of failed jobs, per-file history, usage logging, pause and resume</li>
+  </ul>
+
+  <h2>Protection and operations</h2>
+  <ul>
+    <li>Originals are deleted or moved only on your explicit request, after password authentication</li>
+    <li>Automatic and manual database backups, restore, and reset of app-managed data (originals excluded)</li>
+    <li>Folder watching from the system tray; approval-based updates with automatic rollback on failure</li>
+    <li>Sandboxed JavaScript plugins (QuickJS) for metadata, analysis and export</li>
+    <li>UI in English and Korean, with Japanese, Spanish, French and German language packs</li>
+  </ul>
+
+  <h2>Supported formats</h2>
+  <div class="table-scroll">
+  <table>
+    <tr><th>Type</th><th>Formats</th></tr>
+    <tr><td>Image</td><td>JPG/JPEG, PNG, GIF, WebP, BMP, TIFF, HEIC/HEIF, AVIF, RAW (CR2, NEF, ARW, DNG, etc.)</td></tr>
+    <tr><td>Video</td><td>MP4, MOV, AVI, MKV, WMV, WebM, MPEG/MPG, MTS/M2TS, MXF, etc.</td></tr>
+    <tr><td>Audio</td><td>MP3, WAV, AAC/M4A, FLAC, OGG/Opus, WMA, AIFF</td></tr>
+  </table>
+  </div>
+  <p>Decoding, thumbnails and playback depend on the codec and installed system codecs (e.g. the HEIF extension). Document files are not managed.</p>
+
+  <p><a class="btn" href="https://github.com/laypauls/velio-mam-desktop/releases/latest">Download for Windows</a></p>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <span>velio — local media asset manager · GPL-3.0-only</span>
+    <a href="https://github.com/laypauls/velio-mam-desktop/blob/main/LICENSE">License</a>
+    <a href="https://github.com/laypauls/velio-mam-desktop/blob/main/THIRD_PARTY_NOTICES.md">Third-party notices</a>
+    <a href="https://github.com/laypauls/velio-mam-desktop/releases">Releases</a>
+    <a href="/ko/" hreflang="ko" lang="ko">한국어</a>
+  </div>
+</footer>
+</body>
+</html>

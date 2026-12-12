@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>velio — 무료 로컬 미디어 자산 관리(MAM) Windows 앱</title>
+<meta name="description" content="velio 는 PC·외장 USB·NAS 의 사진·동영상·음성을 원래 위치 그대로 색인해 검색·정리·재활용하는 무료 오픈소스 미디어 자산 관리(MAM) Windows 데스크톱 앱입니다. 오프라인 동작, 원본 미변경, 로컬 AI 의미 검색·음성 인식.">
+<link rel="canonical" href="https://laypauls.github.io/ko/">
+<link rel="alternate" hreflang="en" href="https://laypauls.github.io/">
+<link rel="alternate" hreflang="ko" href="https://laypauls.github.io/ko/">
+<link rel="icon" href="/favicon.png">
+<link rel="stylesheet" href="/assets/site.css">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="velio — 무료 로컬 미디어 자산 관리(MAM) Windows 앱">
+<meta property="og:description" content="PC·USB·NAS 의 사진·영상·음성을 오프라인으로 검색·정리. 원본은 그대로, 로컬 AI 의미 검색. 오픈소스(GPL-3.0).">
+<meta property="og:url" content="https://laypauls.github.io/ko/">
+<meta property="og:image" content="https://laypauls.github.io/assets/preview.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "inLanguage": "ko",
+  "mainEntity": [
+    { "@type": "Question", "name": "velio 는 무료인가요?", "acceptedAnswer": { "@type": "Answer", "text": "네. GPL-3.0-only 라이선스의 오픈소스 소프트웨어이며 유료 등급이 없습니다. 외부 AI 서비스를 쓰기로 하면 그 비용은 사용자의 API 키·구독으로 해당 업체가 청구합니다." } },
+    { "@type": "Question", "name": "내 파일을 수정·이동·복사하나요?", "acceptedAnswer": { "@type": "Answer", "text": "아니요. 파일을 원래 위치에 둔 채 색인하고 자체 라이브러리로 복사하지 않습니다. 원본 삭제·이동은 사용자가 명시적으로 요청하고 비밀번호로 확인할 때만 수행합니다." } },
+    { "@type": "Question", "name": "오프라인에서 동작하나요?", "acceptedAnswer": { "@type": "Answer", "text": "네. 탐색·풀텍스트 검색·의미 검색·로컬 음성 인식·정리 기능은 인터넷 없이 동작합니다. 네트워크는 외부 AI 분석(켠 경우), 로컬 AI 모델 최초 다운로드, 업데이트 확인에만 씁니다." } },
+    { "@type": "Question", "name": "미디어를 클라우드에 올리나요?", "acceptedAnswer": { "@type": "Answer", "text": "외부 AI 분석을 켜고 동의하기 전에는 아무것도 보내지 않습니다. 켠 뒤에도 축소 이미지·대표 프레임·메타데이터/텍스트만 보내며 원본 파일과 원본 음성은 올리지 않습니다." } },
+    { "@type": "Question", "name": "macOS·Linux 에서 쓸 수 있나요?", "acceptedAnswer": { "@type": "Answer", "text": "현재는 Windows 10/11 (x64) 만 지원합니다." } }
+  ]
+}
+</script>
+</head>
+<body>
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="/ko/"><img src="/assets/icon.png" alt="" width="28" height="28">velio.</a>
+    <nav class="main" aria-label="주 메뉴">
+      <a href="#features">기능</a>
+      <a href="#install">설치</a>
+      <a href="#faq">FAQ</a>
+      <a href="/compare/" hreflang="en">비교(영문)</a>
+      <a href="https://github.com/laypauls/velio-mam-desktop/blob/main/README.ko.md">GitHub</a>
+      <a href="/" hreflang="en" lang="en">English</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <h1>무료 로컬 미디어 자산 관리(MAM) Windows 앱</h1>
+    <p class="lead">velio 는 PC·외장 USB·NAS 에 흩어진 사진·동영상·음성을 원래 위치 그대로 색인해 검색·미리보기·재활용할 수 있게 하는 오픈소스 데스크톱 앱입니다. 오프라인으로 동작하고, 원본은 건드리지 않으며, 로컬 AI 로 의미 검색합니다.</p>
+    <div class="actions">
+      <a class="btn" href="https://github.com/laypauls/velio-mam-desktop/releases/latest">Windows 용 다운로드 (x64)</a>
+      <a class="btn ghost" href="https://github.com/laypauls/velio-mam-desktop">GitHub 소스 보기</a>
+    </div>
+    <p class="note">무료 · GPL-3.0 · Windows 10/11 · 초기 개발 단계(0.x), 설치 프로그램 코드 서명 없음</p>
+    <div class="shot"><img src="/assets/preview.png" alt="이미지·영상 썸네일 그리드와 검색창이 있는 velio 갤러리 화면" width="1410" height="1039"></div>
+  </div>
+</section>
+
+<div class="wrap">
+  <div class="pillars">
+    <div class="card"><h3>오프라인 우선</h3><p>탐색·풀텍스트 검색·의미 검색·로컬 음성 인식이 인터넷 없이 동작합니다.</p></div>
+    <div class="card"><h3>원본은 그대로</h3><p>파일을 원래 위치에서 색인합니다. 라이브러리로 복사하지 않고, 비밀번호로 확인한 명시적 요청 없이는 원본을 바꾸지 않습니다.</p></div>
+    <div class="card"><h3>로컬 AI 검색</h3><p>설명으로 이미지·영상 프레임을 찾고, 비슷한 미디어를 찾고, 영상·음성 속 말소리로 검색합니다.</p></div>
+    <div class="card"><h3>대규모 라이브러리</h3><p>미디어 100만 개 규모에서 검색 첫 화면 3초 이내를 목표로 설계했습니다.</p></div>
+  </div>
+
+  <main class="doc">
+    <h2 id="features">주요 기능</h2>
+    <ul>
+      <li>로컬 드라이브·외장 USB·NAS 의 여러 관리 폴더 등록, 실시간 변경 감지·주기적 재스캔·중단 후 이어하기</li>
+      <li>경로만 바뀐 파일은 기존 자산에 재연결, 전체 내용 해시로 완전 중복 판정</li>
+      <li>드라이브·NAS 연결이 끊겨도 삭제하지 않고 <code>오프라인</code> 표시 — 썸네일·태그·검색 정보 유지</li>
+      <li>파일명·태그·메모·메타데이터·AI 설명·음성 전사 풀텍스트 검색(한국어 형태소 분석) + 유형·날짜·길이·크기 필터</li>
+      <li>자연어 의미 검색·유사 이미지/영상 검색(로컬 CLIP, multilingual-e5), whisper.cpp 로컬 음성 인식</li>
+      <li>태그·메모·즐겨찾기·별점·가상 컬렉션, 사용자 정의 메타데이터 필드, 일괄 복사·내보내기</li>
+      <li>이미지 뷰어와 전문 코덱을 지원하는 내장 영상·음성 플레이어(libmpv), 외부 자막·장면 전환 검출</li>
+      <li>선택 사항인 외부 AI(OpenAI·Gemini·Claude) 분석 — 동의 전에는 아무것도 보내지 않음</li>
+      <li>자동·수동 DB 백업과 복원, 승인 기반 업데이트와 실패 시 자동 롤백, 샌드박스 플러그인</li>
+      <li>지원 형식: 이미지(JPG·PNG·HEIC·AVIF·RAW 등), 영상(MP4·MOV·MKV·MXF 등), 음성(MP3·WAV·FLAC 등). 문서 파일은 관리하지 않음</li>
+    </ul>
+
+    <h2 id="install">설치</h2>
+    <ol>
+      <li><a href="https://github.com/laypauls/velio-mam-desktop/releases/latest">최신 릴리스</a>에서 <code>velio_&lt;버전&gt;_x64-setup.exe</code> 를 받습니다.</li>
+      <li>실행합니다. 현재 사용자에게 설치되며 관리자 권한이 필요 없습니다.</li>
+      <li>코드 서명이 없어 SmartScreen 경고가 뜨면 <strong>추가 정보 → 실행</strong> 을 누릅니다.</li>
+      <li>앱에서 미디어가 있는 폴더(로컬·USB·NAS)를 추가합니다.</li>
+    </ol>
+    <p>요구 사항: Windows 10/11 (x64), WebView2 Runtime. 데이터는 <code>%LOCALAPPDATA%\MAMDesktop\MAMData</code> 에 저장되고 원본 폴더에는 아무것도 쓰지 않습니다.</p>
+
+    <h2 id="faq">자주 묻는 질문</h2>
+    <dl class="faq">
+      <dt>무료인가요?</dt>
+      <dd>네. GPL-3.0-only 라이선스의 오픈소스 소프트웨어이며 유료 등급이 없습니다. 외부 AI 서비스를 쓰기로 하면 그 비용은 사용자의 API 키·구독으로 해당 업체가 청구합니다.</dd>
+      <dt>내 파일을 수정·이동·복사하나요?</dt>
+      <dd>아니요. 파일을 원래 위치에 둔 채 색인하고 자체 라이브러리로 복사하지 않습니다. 원본 삭제·이동은 사용자가 명시적으로 요청하고 비밀번호로 확인할 때만 수행합니다.</dd>
+      <dt>오프라인에서 동작하나요?</dt>
+      <dd>네. 네트워크는 외부 AI 분석(켠 경우), 로컬 AI 모델 최초 다운로드, 업데이트 확인에만 씁니다.</dd>
+      <dt>미디어를 클라우드에 올리나요?</dt>
+      <dd>외부 AI 분석을 켜고 동의하기 전에는 아무것도 보내지 않습니다. 켠 뒤에도 축소 이미지·대표 프레임·메타데이터/텍스트만 보내며 원본 파일과 원본 음성은 올리지 않습니다.</dd>
+      <dt>macOS·Linux 에서 쓸 수 있나요?</dt>
+      <dd>현재는 Windows 10/11 (x64) 만 지원합니다.</dd>
+      <dt>MAM 과 DAM 은 무엇이 다른가요?</dt>
+      <dd>MAM(미디어 자산 관리)은 주로 영상·음성 같은 시간 기반 미디어를, DAM(디지털 자산 관리)은 주로 이미지·문서를 다룹니다. velio 는 이미지·영상·음성을 관리하며 문서는 다루지 않습니다.</dd>
+    </dl>
+  </main>
+</div>
+
+<footer class="site">
+  <div class="wrap">
+    <span>velio — 로컬 미디어 자산 관리 · GPL-3.0-only</span>
+    <a href="https://github.com/laypauls/velio-mam-desktop/blob/main/LICENSE">라이선스</a>
+    <a href="https://github.com/laypauls/velio-mam-desktop/blob/main/THIRD_PARTY_NOTICES.md">제3자 고지</a>
+    <a href="https://github.com/laypauls/velio-mam-desktop/releases">릴리스</a>
+    <a href="/" hreflang="en" lang="en">English</a>
+  </div>
+</footer>
+</body>
+</html>

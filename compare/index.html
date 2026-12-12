@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>velio vs Eagle, digiKam, Adobe Bridge, XnView MP, Hydrus, TagSpaces — local media management compared</title>
+<meta name="description" content="An objective comparison of velio with Eagle, digiKam, Adobe Bridge, XnView MP, Hydrus Network and TagSpaces: price, license, platforms, media types, local AI search, speech-to-text and whether files stay in place.">
+<link rel="canonical" href="https://laypauls.github.io/compare/">
+<link rel="icon" href="/favicon.png">
+<link rel="stylesheet" href="/assets/site.css">
+</head>
+<body>
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="/"><img src="/assets/icon.png" alt="" width="28" height="28">velio.</a>
+    <nav class="main" aria-label="Main">
+      <a href="/features/">Features</a>
+      <a href="/install/">Install</a>
+      <a href="/compare/" aria-current="page">Compare</a>
+      <a href="/faq/">FAQ</a>
+      <a href="https://github.com/laypauls/velio-mam-desktop">GitHub</a>
+      <a href="/ko/" hreflang="ko" lang="ko">한국어</a>
+    </nav>
+  </div>
+</header>
+
+<main class="doc wrap">
+  <h1>velio compared with other local media managers</h1>
+  <p>This page compares velio with desktop tools people often use to organize their own photos, videos and audio. Facts about other products come from their official pages, linked below, as checked on <strong>2026-12-12</strong>. "Not stated" means the official pages we checked did not say — not that the feature is missing. Corrections are welcome via <a href="https://github.com/laypauls/velio-mam-desktop/issues">GitHub issues</a>.</p>
+
+  <div class="table-scroll">
+  <table>
+    <tr>
+      <th>App</th><th>Price / license</th><th>Platforms</th><th>Media</th><th>AI / natural-language search</th><th>Files stay where they are?</th>
+    </tr>
+    <tr>
+      <td><strong>velio</strong></td>
+      <td>Free, open source (GPL-3.0-only)</td>
+      <td>Windows 10/11 only</td>
+      <td>Images, video, audio</td>
+      <td>Yes, local (CLIP, multilingual-e5) + local speech-to-text (whisper.cpp); optional external AI</td>
+      <td>Yes — indexes in place</td>
+    </tr>
+    <tr>
+      <td><a href="https://en.eagle.cool/">Eagle</a></td>
+      <td>Paid, one-time ($34.95, 2 devices) <a href="https://en.eagle.cool/support/article/eagle-pricing">[src]</a></td>
+      <td>Windows, macOS</td>
+      <td>Images, video, audio</td>
+      <td>Yes, AI search runs locally <a href="https://community-en.eagle.cool/plugin/ai-search">[src]</a></td>
+      <td>No — files are copied into the Eagle library <a href="https://eagle.cool/support/article/does-eagle-import-files-by-copying-or-indexing">[src]</a></td>
+    </tr>
+    <tr>
+      <td><a href="https://www.digikam.org/">digiKam</a></td>
+      <td>Free, open source (GPL)</td>
+      <td>Windows, macOS, Linux <a href="https://www.digikam.org/download/">[src]</a></td>
+      <td>Photos, raw, video <a href="https://www.digikam.org/about/">[src]</a></td>
+      <td>Yes, local AI tools and natural-language search (9.2.0) <a href="https://www.digikam.org/news/2026-11-29-9.2.0_release_announcement/">[src]</a></td>
+      <td>Not stated</td>
+    </tr>
+    <tr>
+      <td><a href="https://www.adobe.com/products/bridge.html">Adobe Bridge</a></td>
+      <td>Free download; some features need Creative Cloud <a href="https://www.adobe.com/products/bridge.html">[src]</a></td>
+      <td>Windows 11, macOS <a href="https://helpx.adobe.com/bridge/desktop/get-started/technical-requirements.html">[src]</a></td>
+      <td>Images, raw, Adobe project files</td>
+      <td>Not stated (search by name and keywords) <a href="https://helpx.adobe.com/bridge/desktop/organize-and-find-files/organize-files-and-folders/search-for-files-and-folders.html">[src]</a></td>
+      <td>Browses folders</td>
+    </tr>
+    <tr>
+      <td><a href="https://www.xnview.com/en/xnviewmp/">XnView MP</a></td>
+      <td>Free for private/educational use; paid for companies <a href="https://www.xnview.com/en/xnviewmp/">[src]</a></td>
+      <td>Windows, macOS, Linux</td>
+      <td>Images (500+ formats), video playback</td>
+      <td>No semantic search stated (face detection)</td>
+      <td>Browses folders</td>
+    </tr>
+    <tr>
+      <td><a href="https://hydrusnetwork.github.io/hydrus/">Hydrus Network</a></td>
+      <td>Free, open source (WTFPL)</td>
+      <td>Windows, Linux; macOS from source</td>
+      <td>Images, video, audio <a href="https://hydrusnetwork.github.io/hydrus/filetypes.html">[src]</a></td>
+      <td>Not stated</td>
+      <td>No — files are imported into its database folder <a href="https://hydrusnetwork.github.io/hydrus/getting_started_importing.html">[src]</a></td>
+    </tr>
+    <tr>
+      <td><a href="https://www.tagspaces.org/">TagSpaces</a></td>
+      <td>Lite free and open source (AGPL-3.0); Pro paid <a href="https://www.tagspaces.org/products/">[src]</a></td>
+      <td>Windows, macOS, Linux, web, mobile</td>
+      <td>Images, video, audio, documents</td>
+      <td>Local AI via Ollama (beta); Pro generates tags and descriptions</td>
+      <td>Yes — tags in file names or sidecar files</td>
+    </tr>
+  </table>
+  </div>
+
+  <h2>When velio is a good fit</h2>
+  <ul>
+    <li>You want media to <strong>stay in its current folders</strong> on local drives, USB drives or a NAS, rather than being imported into an app library.</li>
+    <li>You manage <strong>video and audio</strong> as well as images, and want to search <strong>what was said</strong> in them with local speech-to-text.</li>
+    <li>You want a <strong>free, open-source</strong> app that works offline and never uploads originals.</li>
+  </ul>
+
+  <h2>When another tool may fit better</h2>
+  <ul>
+    <li>You need <strong>macOS or Linux</strong> — velio is Windows-only (digiKam, XnView MP, TagSpaces are cross-platform).</li>
+    <li>You need a mature, long-established tool — velio is in early development (0.x) and its installer is not code-signed yet.</li>
+    <li>Your work is mostly <strong>photo editing workflows</strong> tied to Adobe apps (Adobe Bridge) or <strong>design inspiration boards</strong> (Eagle).</li>
+    <li>You need a <strong>multi-user server</strong> MAM for a team — velio is a single-user desktop app.</li>
+  </ul>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <span>velio — local media asset manager · GPL-3.0-only</span>
+    <a href="https://github.com/laypauls/velio-mam-desktop/blob/main/LICENSE">License</a>
+    <a href="https://github.com/laypauls/velio-mam-desktop/blob/main/THIRD_PARTY_NOTICES.md">Third-party notices</a>
+    <a href="https://github.com/laypauls/velio-mam-desktop/releases">Releases</a>
+    <a href="/ko/" hreflang="ko" lang="ko">한국어</a>
+  </div>
+</footer>
+</body>
+</html>

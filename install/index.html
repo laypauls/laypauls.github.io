@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Install velio on Windows 10/11 — download, requirements, SmartScreen</title>
+<meta name="description" content="How to download and install velio, the free local media asset management app for Windows: system requirements, SmartScreen warning, updates, data location and uninstalling.">
+<link rel="canonical" href="https://laypauls.github.io/install/">
+<link rel="icon" href="/favicon.png">
+<link rel="stylesheet" href="/assets/site.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "name": "Install velio on Windows",
+  "step": [
+    { "@type": "HowToStep", "text": "Download velio_<version>_x64-setup.exe from the latest GitHub release." },
+    { "@type": "HowToStep", "text": "Run the installer. It installs for the current user without administrator rights." },
+    { "@type": "HowToStep", "text": "If Windows SmartScreen warns about an unrecognized app, choose More info, then Run anyway." },
+    { "@type": "HowToStep", "text": "Start velio and add the folders that contain your media." }
+  ]
+}
+</script>
+</head>
+<body>
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="/"><img src="/assets/icon.png" alt="" width="28" height="28">velio.</a>
+    <nav class="main" aria-label="Main">
+      <a href="/features/">Features</a>
+      <a href="/install/" aria-current="page">Install</a>
+      <a href="/compare/">Compare</a>
+      <a href="/faq/">FAQ</a>
+      <a href="https://github.com/laypauls/velio-mam-desktop">GitHub</a>
+      <a href="/ko/" hreflang="ko" lang="ko">한국어</a>
+    </nav>
+  </div>
+</header>
+
+<main class="doc wrap">
+  <h1>Install velio</h1>
+
+  <h2>Requirements</h2>
+  <ul>
+    <li>Windows 10 or Windows 11, 64-bit (x64)</li>
+    <li>WebView2 Runtime (included in Windows 11)</li>
+    <li>Internet access only for the first download of local AI models, optional external AI analysis and update checks</li>
+  </ul>
+
+  <h2>Steps</h2>
+  <ol>
+    <li>Download <code>velio_&lt;version&gt;_x64-setup.exe</code> from the <a href="https://github.com/laypauls/velio-mam-desktop/releases/latest">latest release on GitHub</a>.</li>
+    <li>Run the installer. It installs for the current user — no administrator rights needed.</li>
+    <li>The installer is not code-signed yet, so Windows SmartScreen may show "Windows protected your PC". Choose <strong>More info → Run anyway</strong>.</li>
+    <li>Start velio and add the folders (local, USB or NAS) that contain your media. Scanning, thumbnails and indexing run in the background.</li>
+  </ol>
+
+  <h2>Updates</h2>
+  <p>velio checks for new versions and installs one only after you approve it. The database is backed up before the update, and a failed update rolls back to the previous version automatically.</p>
+
+  <h2>Where your data is stored</h2>
+  <p>The database, search indexes, thumbnail cache, AI models, backups and logs are stored in <code>%LOCALAPPDATA%\MAMDesktop\MAMData</code> by default; the location can be changed in Settings. Nothing is written to your media folders. Uninstalling keeps this data.</p>
+
+  <h2>Build from source</h2>
+  <p>See <a href="https://github.com/laypauls/velio-mam-desktop#building-from-source">Building from source</a> in the README (Node.js, pnpm, Rust and Visual Studio Build Tools).</p>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <span>velio — local media asset manager · GPL-3.0-only</span>
+    <a href="https://github.com/laypauls/velio-mam-desktop/blob/main/LICENSE">License</a>
+    <a href="https://github.com/laypauls/velio-mam-desktop/blob/main/THIRD_PARTY_NOTICES.md">Third-party notices</a>
+    <a href="https://github.com/laypauls/velio-mam-desktop/releases">Releases</a>
+    <a href="/ko/" hreflang="ko" lang="ko">한국어</a>
+  </div>
+</footer>
+</body>
+</html>

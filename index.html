@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>velio — Free Local Media Asset Management (MAM) App for Windows</title>
+<meta name="description" content="velio is a free, open-source media asset management (MAM) desktop app for Windows. Index, search and reuse the images, videos and audio on your PC, USB drives and NAS — offline, originals untouched, with local AI semantic search.">
+<link rel="canonical" href="https://laypauls.github.io/">
+<link rel="alternate" hreflang="en" href="https://laypauls.github.io/">
+<link rel="alternate" hreflang="ko" href="https://laypauls.github.io/ko/">
+<link rel="icon" href="/favicon.png">
+<link rel="stylesheet" href="/assets/site.css">
+<meta property="og:type" content="website">
+<meta property="og:title" content="velio — Free Local Media Asset Management (MAM) for Windows">
+<meta property="og:description" content="Index, search and reuse your images, videos and audio on PC, USB and NAS — offline, with local AI semantic search. Open source (GPL-3.0).">
+<meta property="og:url" content="https://laypauls.github.io/">
+<meta property="og:image" content="https://laypauls.github.io/assets/preview.png">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "velio",
+  "alternateName": "velio.",
+  "description": "Free, open-source local media asset management (MAM) desktop app for Windows. Indexes images, videos and audio on local drives, USB drives and NAS in place, with offline full-text search, local AI semantic search and speech-to-text.",
+  "applicationCategory": "MultimediaApplication",
+  "applicationSubCategory": "Media Asset Management",
+  "operatingSystem": "Windows 10, Windows 11",
+  "license": "https://www.gnu.org/licenses/gpl-3.0.html",
+  "isAccessibleForFree": true,
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+  "downloadUrl": "https://github.com/laypauls/velio-mam-desktop/releases/latest",
+  "codeRepository": "https://github.com/laypauls/velio-mam-desktop",
+  "url": "https://laypauls.github.io/",
+  "screenshot": "https://laypauls.github.io/assets/preview.png",
+  "inLanguage": ["en", "ko", "ja", "es", "fr", "de"]
+}
+</script>
+</head>
+<body>
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="/"><img src="/assets/icon.png" alt="" width="28" height="28">velio.</a>
+    <nav class="main" aria-label="Main">
+      <a href="/features/">Features</a>
+      <a href="/install/">Install</a>
+      <a href="/compare/">Compare</a>
+      <a href="/faq/">FAQ</a>
+      <a href="https://github.com/laypauls/velio-mam-desktop">GitHub</a>
+      <a href="/ko/" hreflang="ko" lang="ko">한국어</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <h1>Free local Media Asset Management (MAM) for Windows</h1>
+    <p class="lead">velio is an open-source desktop app that indexes the images, videos and audio on your PC, USB drives and NAS — so you can search, preview and reuse them. Offline, originals untouched, with local AI semantic search.</p>
+    <div class="actions">
+      <a class="btn" href="https://github.com/laypauls/velio-mam-desktop/releases/latest">Download for Windows (x64)</a>
+      <a class="btn ghost" href="https://github.com/laypauls/velio-mam-desktop">View source on GitHub</a>
+    </div>
+    <p class="note">Free · GPL-3.0 · Windows 10/11 · early development (0.x), installer not code-signed</p>
+    <div class="shot"><img src="/assets/preview.png" alt="velio gallery screen showing a virtualized grid of image and video thumbnails with a search bar" width="1410" height="1039"></div>
+  </div>
+</section>
+
+<div class="wrap">
+  <div class="pillars">
+    <div class="card"><h3>Offline first</h3><p>Browsing, full-text search, semantic search and local speech-to-text work without the internet.</p></div>
+    <div class="card"><h3>Originals untouched</h3><p>Files are indexed where they are. Nothing is copied into a library, and nothing is changed without your explicit, password-confirmed request.</p></div>
+    <div class="card"><h3>AI search, locally</h3><p>Find images and video frames by describing them, find similar media, and search what was said in videos and audio.</p></div>
+    <div class="card"><h3>Built for large libraries</h3><p>Designed for up to 1 million media files, targeting the first page of results within 3 seconds.</p></div>
+  </div>
+
+  <section class="band">
+    <h2>What is velio?</h2>
+    <p>velio is a single-user <strong>media asset management (MAM)</strong> application for Windows. It automatically registers, organizes and indexes the media you own — scattered across local drives, external USB drives and NAS shares — and lets you find it again by file name, tags, notes, metadata, AI-generated descriptions or a natural-language description. Disconnected drives are marked offline, not deleted, so thumbnails, tags and search data stay available.</p>
+    <p>It is built with Tauri 2, Rust and React, uses SQLite as its source of truth, Tantivy for full-text search and local ONNX models (CLIP, multilingual-e5) and whisper.cpp for AI features. Optional external AI analysis (OpenAI, Gemini, Claude) is off until you give consent.</p>
+    <p><a href="/features/">See all features →</a></p>
+  </section>
+
+  <section class="band">
+    <h2>Who is it for?</h2>
+    <ul>
+      <li><strong>Video editors and creators</strong> who need to find footage, B-roll and audio across project drives.</li>
+      <li><strong>Photographers</strong> searching years of RAW and JPEG archives by date, camera metadata or description.</li>
+      <li><strong>NAS owners</strong> who want a searchable media library that keeps working while the NAS is offline.</li>
+      <li><strong>Anyone</strong> organizing family videos, voice memos and screenshots without moving files.</li>
+    </ul>
+  </section>
+</div>
+
+<footer class="site">
+  <div class="wrap">
+    <span>velio — local media asset manager · GPL-3.0-only</span>
+    <a href="https://github.com/laypauls/velio-mam-desktop/blob/main/LICENSE">License</a>
+    <a href="https://github.com/laypauls/velio-mam-desktop/blob/main/THIRD_PARTY_NOTICES.md">Third-party notices</a>
+    <a href="https://github.com/laypauls/velio-mam-desktop/releases">Releases</a>
+    <a href="/ko/" hreflang="ko" lang="ko">한국어</a>
+  </div>
+</footer>
+</body>
+</html>
